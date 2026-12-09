@@ -7,8 +7,6 @@ use App\Controller\AppController;
 use Cake\Datasource\Exception\RecordNotFoundException;
 use Cake\Event\EventInterface;
 use Cake\Http\Exception\BadRequestException;
-use Cake\I18n\DateTime;
-use Cake\Log\Log;
 use Calendar\Service\CalendarService;
 
 /**
